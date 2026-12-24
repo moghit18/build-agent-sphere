@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build outputs & generated bundles
+dist/
+build/
+server.js
+server.prod.mjs
+*.tsbuildinfo
+
+# Environment & local credential files
+.env
+.env.*
+!.env.example
+firebase-applet-config.json
+serviceAccountKey.json
+*-service-account*.json
+*credentials*.json
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Platform & tooling caches
+.vercel/
+.cache/
+.vite/
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & temp files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.tmp
+*.temp

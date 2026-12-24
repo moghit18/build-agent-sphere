@@ -1,0 +1,6 @@
+{
+  "name": "AgentSphere AI",
+  "description": "Autonomous Multi-Agent Intelligence & Workflow Automation Platform with specialized orchestration, document RAG, data analytics, ML forecasting, and human-in-the-loop approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
